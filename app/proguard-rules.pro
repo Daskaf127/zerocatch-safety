@@ -1,4 +1,4 @@
-# ZeroCatch Safety — R8 rules for the sideloadable minified APK.
+# SafeReach — R8 rules for the sideloadable minified APK.
 # Compose, Navigation, and DataStore already ship consumer rules. Keep only
 # reflection-heavy libraries and manifest entry points.
 

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ZeroCatch Safety</string>
-    <string name="disguise_normal">ZeroCatch Safety</string>
+    <string name="app_name">SafeReach</string>
+    <string name="disguise_normal">SafeReach</string>
     <string name="disguise_weather_name">Pogoda</string>
     <string name="disguise_notes_name">Notatki</string>
     <string name="default_caller_name">Mama</string>
     <string name="onboarding_step">Step %1$d of %2$d</string>
     <string name="onboarding_language_title">Wybierz język</string>
-    <string name="onboarding_language_subtitle">ZeroCatch Safety supports 24 European languages. You can change this later in Settings.</string>
+    <string name="onboarding_language_subtitle">SafeReach supports 24 European languages. You can change this later in Settings.</string>
     <string name="tutorial_next">Dalej</string>
     <string name="tutorial_back">Wstecz</string>
     <string name="tutorial_skip">Pomiń</string>
@@ -27,7 +27,7 @@
     <string name="permissions_grant">Grant safety permissions</string>
     <string name="tutorial_battery_button">Allow unrestricted battery use</string>
     <string name="tutorial_disclaimer_title">Important disclaimer</string>
-    <string name="tutorial_disclaimer_body">ZeroCatch Safety to narzędzie pomocnicze. Nie zastępuje numeru 112, policji ani służb medycznych. Zawsze dzwoń pod 112, gdy możesz.</string>
+    <string name="tutorial_disclaimer_body">SafeReach to narzędzie pomocnicze. Nie zastępuje numeru 112, policji ani służb medycznych. Zawsze dzwoń pod 112, gdy możesz.</string>
     <string name="tutorial_test_title">Safe test mode</string>
     <string name="tutorial_test_body">Przytrzymaj SOS, aby wypróbować przebieg. Tryb testowy nigdy nie wysyła prawdziwego SMS-a i działa nawet bez kontaktów lub PIN-u. Użyj Zatrzymaj test, aby zakończyć. Po ustawieniu PIN-u w Ustawieniach możesz też przećwiczyć anulowanie prawdziwym PIN-em i fałszywy PIN.</string>
     <string name="test_duress_active">Fake PIN accepted. The test alert is still running silently.</string>
@@ -63,7 +63,7 @@
     <string name="fake_call_accept">Accept</string>
     <string name="fake_call_decline">Decline</string>
     <string name="widget_sos_hint">Hold the SOS button for 2 seconds to start an alert.</string>
-    <string name="widget_label">ZeroCatch SOS</string>
+    <string name="widget_label">SafeReach SOS</string>
     <string name="widget_sos">SOS</string>
     <string name="settings_title">Ustawienia</string>
     <string name="settings_language">Language</string>
@@ -142,7 +142,7 @@
     <string name="support_body">Every safety feature is free. There are no ads and nothing is locked behind payment.</string>
     <string name="support_free_note">This app stays fully usable without paying anything.</string>
     <string name="support_tip_disabled">Voluntary tips are turned off in this build. The studio can enable them later with a Gradle flag if needed.</string>
-    <string name="sms_sos_template">SOS z ZeroCatch Safety. Potrzebuję pomocy. Moja lokalizacja: {location}</string>
+    <string name="sms_sos_template">SOS z SafeReach. Potrzebuję pomocy. Moja lokalizacja: {location}</string>
     <string name="sms_home_expired_template">Minął czas Dotarłem do domu. Mogę potrzebować pomocy. Lokalizacja: {location}</string>
     <string name="sms_call_me_template">Zadzwoń do mnie teraz. Potrzebuję pretekstu, żeby wyjść albo porozmawiać. To pilne.</string>
     <string name="sms_low_battery_template">Bateria telefonu ma 5%%. Ostatnia znana lokalizacja: {location}</string>
@@ -159,7 +159,7 @@
     <string name="notification_sos_text">Location texts repeat until you cancel with your real PIN.</string>
     <string name="notification_sos_test_title">SOS test mode</string>
     <string name="notification_sos_test_text">No real SMS is being sent.</string>
-    <string name="notification_idle_title">ZeroCatch Safety</string>
+    <string name="notification_idle_title">SafeReach</string>
     <string name="notification_idle_text">Ready</string>
     <string name="notification_timer_title">Got Home Safe</string>
     <string name="notification_triggers_title">Safety triggers on</string>

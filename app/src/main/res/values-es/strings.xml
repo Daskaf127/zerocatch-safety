@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ZeroCatch Safety</string>
-    <string name="disguise_normal">ZeroCatch Safety</string>
+    <string name="app_name">SafeReach</string>
+    <string name="disguise_normal">SafeReach</string>
     <string name="disguise_weather_name">Tiempo</string>
     <string name="disguise_notes_name">Notas</string>
     <string name="default_caller_name">Mamá</string>
     <string name="onboarding_step">Paso %1$d de %2$d</string>
     <string name="onboarding_language_title">Elige tu idioma</string>
-    <string name="onboarding_language_subtitle">ZeroCatch Safety admite 24 idiomas europeos. Puedes cambiarlo más tarde en Ajustes.</string>
+    <string name="onboarding_language_subtitle">SafeReach admite 24 idiomas europeos. Puedes cambiarlo más tarde en Ajustes.</string>
     <string name="tutorial_next">Continuar</string>
     <string name="tutorial_back">Atrás</string>
     <string name="tutorial_skip">Saltar</string>
@@ -27,7 +27,7 @@
     <string name="permissions_grant">Conceder permisos de seguridad</string>
     <string name="tutorial_battery_button">Permitir uso sin restricción de batería</string>
     <string name="tutorial_disclaimer_title">Aviso importante</string>
-    <string name="tutorial_disclaimer_body">ZeroCatch Safety es una herramienta de ayuda. No sustituye al número europeo de emergencias 112, a la policía ni a los servicios médicos. Llama siempre al 112 cuando puedas.</string>
+    <string name="tutorial_disclaimer_body">SafeReach es una herramienta de ayuda. No sustituye al número europeo de emergencias 112, a la policía ni a los servicios médicos. Llama siempre al 112 cuando puedas.</string>
     <string name="tutorial_test_title">Modo de prueba seguro</string>
     <string name="tutorial_test_body">Mantén SOS para probar el flujo. El modo de prueba nunca envía un SMS real y funciona aunque aún no haya contactos ni PIN. Usa Detener prueba para acabarlo. Cuando configures el PIN en Ajustes, también podrás practicar la cancelación con PIN real y el PIN falso.</string>
     <string name="test_duress_active">PIN falso aceptado. La alerta de prueba sigue en silencio.</string>
@@ -63,7 +63,7 @@
     <string name="fake_call_accept">Aceptar</string>
     <string name="fake_call_decline">Rechazar</string>
     <string name="widget_sos_hint">Mantén el botón SOS 2 segundos para iniciar una alerta.</string>
-    <string name="widget_label">ZeroCatch SOS</string>
+    <string name="widget_label">SafeReach SOS</string>
     <string name="widget_sos">SOS</string>
     <string name="settings_title">Ajustes</string>
     <string name="settings_language">Idioma</string>
@@ -142,7 +142,7 @@
     <string name="support_body">Todas las funciones de seguridad son gratuitas. No hay anuncios ni nada bloqueado por un pago.</string>
     <string name="support_free_note">La app se puede usar por completo sin pagar nada.</string>
     <string name="support_tip_disabled">Las propinas voluntarias están desactivadas en esta versión.</string>
-    <string name="sms_sos_template">SOS de ZeroCatch Safety. Necesito ayuda. Mi ubicación: {location}</string>
+    <string name="sms_sos_template">SOS de SafeReach. Necesito ayuda. Mi ubicación: {location}</string>
     <string name="sms_home_expired_template">El temporizador Llegué a casa ha caducado. Puede que necesite ayuda. Ubicación: {location}</string>
     <string name="sms_call_me_template">Llámame ahora, por favor. Necesito una excusa para irme o hablar. Es urgente.</string>
     <string name="sms_low_battery_template">La batería de mi teléfono está al 5 %%. Última ubicación conocida: {location}</string>
@@ -159,7 +159,7 @@
     <string name="notification_sos_text">Los SMS de ubicación se repiten hasta que canceles con tu PIN real.</string>
     <string name="notification_sos_test_title">SOS de prueba</string>
     <string name="notification_sos_test_text">No se envía ningún SMS real.</string>
-    <string name="notification_idle_title">ZeroCatch Safety</string>
+    <string name="notification_idle_title">SafeReach</string>
     <string name="notification_idle_text">Listo</string>
     <string name="notification_timer_title">Llegué a casa</string>
     <string name="notification_triggers_title">Activadores de seguridad activos</string>

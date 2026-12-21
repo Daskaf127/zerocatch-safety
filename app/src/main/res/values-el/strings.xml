@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ZeroCatch Safety</string>
-    <string name="disguise_normal">ZeroCatch Safety</string>
+    <string name="app_name">SafeReach</string>
+    <string name="disguise_normal">SafeReach</string>
     <string name="disguise_weather_name">Καιρός</string>
     <string name="disguise_notes_name">Σημειώσεις</string>
     <string name="default_caller_name">Μαμά</string>
     <string name="onboarding_step">Βήμα %1$d από %2$d</string>
     <string name="onboarding_language_title">Επιλέξτε γλώσσα</string>
-    <string name="onboarding_language_subtitle">Το ZeroCatch Safety υποστηρίζει 24 ευρωπαϊκές γλώσσες. Μπορείτε να την αλλάξετε αργότερα στις Ρυθμίσεις.</string>
+    <string name="onboarding_language_subtitle">Το SafeReach υποστηρίζει 24 ευρωπαϊκές γλώσσες. Μπορείτε να την αλλάξετε αργότερα στις Ρυθμίσεις.</string>
     <string name="tutorial_next">Συνέχεια</string>
     <string name="tutorial_back">Πίσω</string>
     <string name="tutorial_skip">Παράλειψη</string>
@@ -27,7 +27,7 @@
     <string name="permissions_grant">Παραχώρηση αδειών ασφαλείας</string>
     <string name="tutorial_battery_button">Να επιτρέπεται χρήση χωρίς περιορισμό μπαταρίας</string>
     <string name="tutorial_disclaimer_title">Σημαντική αποποίηση</string>
-    <string name="tutorial_disclaimer_body">Το ZeroCatch Safety είναι βοηθητικό εργαλείο. Δεν αντικαθιστά τον ευρωπαϊκό αριθμό έκτακτης ανάγκης 112, την αστυνομία ή τις ιατρικές υπηρεσίες. Καλέστε πάντα το 112 όταν μπορείτε.</string>
+    <string name="tutorial_disclaimer_body">Το SafeReach είναι βοηθητικό εργαλείο. Δεν αντικαθιστά τον ευρωπαϊκό αριθμό έκτακτης ανάγκης 112, την αστυνομία ή τις ιατρικές υπηρεσίες. Καλέστε πάντα το 112 όταν μπορείτε.</string>
     <string name="tutorial_test_title">Ασφαλής δοκιμαστική λειτουργία</string>
     <string name="tutorial_test_body">Κρατήστε το SOS για να δοκιμάσετε τη ροή. Η δοκιμή δεν στέλνει πραγματικό SMS και λειτουργεί ακόμη και πριν αποθηκευτούν επαφές ή PIN. Χρησιμοποιήστε Διακοπή δοκιμής για να τελειώσει. Αφού ορίσετε PIN στις Ρυθμίσεις, μπορείτε να δοκιμάσετε και την ακύρωση με πραγματικό PIN και το Ψεύτικο PIN.</string>
     <string name="test_duress_active">Το Ψεύτικο PIN έγινε δεκτό. Η δοκιμαστική ειδοποίηση συνεχίζεται αθόρυβα.</string>
@@ -63,7 +63,7 @@
     <string name="fake_call_accept">Απάντηση</string>
     <string name="fake_call_decline">Απόρριψη</string>
     <string name="widget_sos_hint">Κρατήστε το κουμπί SOS για 2 δευτερόλεπτα για να ξεκινήσει η ειδοποίηση.</string>
-    <string name="widget_label">ZeroCatch SOS</string>
+    <string name="widget_label">SafeReach SOS</string>
     <string name="widget_sos">SOS</string>
     <string name="settings_title">Ρυθμίσεις</string>
     <string name="settings_language">Γλώσσα</string>
@@ -142,7 +142,7 @@
     <string name="support_body">Κάθε λειτουργία ασφαλείας είναι δωρεάν. Δεν υπάρχουν διαφημίσεις και τίποτα δεν κλειδώνει πίσω από πληρωμή.</string>
     <string name="support_free_note">Η εφαρμογή παραμένει πλήρως χρησιμοποιήσιμη χωρίς καμία πληρωμή.</string>
     <string name="support_tip_disabled">Τα προαιρετικά φιλοδωρήματα είναι απενεργοποιημένα σε αυτή την έκδοση.</string>
-    <string name="sms_sos_template">SOS από το ZeroCatch Safety. Χρειάζομαι βοήθεια. Η τοποθεσία μου: {location}</string>
+    <string name="sms_sos_template">SOS από το SafeReach. Χρειάζομαι βοήθεια. Η τοποθεσία μου: {location}</string>
     <string name="sms_home_expired_template">Έληξε ο χρόνος Έφτασα σπίτι. Μπορεί να χρειάζομαι βοήθεια. Τοποθεσία: {location}</string>
     <string name="sms_call_me_template">Πάρε με τώρα, σε παρακαλώ. Χρειάζομαι μια δικαιολογία για να φύγω ή να μιλήσω. Είναι επείγον.</string>
     <string name="sms_low_battery_template">Η μπαταρία του κινητού μου είναι στο 5%%. Τελευταία γνωστή τοποθεσία: {location}</string>
@@ -159,7 +159,7 @@
     <string name="notification_sos_text">Τα SMS τοποθεσίας επαναλαμβάνονται μέχρι να ακυρώσετε με το πραγματικό PIN.</string>
     <string name="notification_sos_test_title">Δοκιμαστικό SOS</string>
     <string name="notification_sos_test_text">Δεν αποστέλλεται πραγματικό SMS.</string>
-    <string name="notification_idle_title">ZeroCatch Safety</string>
+    <string name="notification_idle_title">SafeReach</string>
     <string name="notification_idle_text">Έτοιμο</string>
     <string name="notification_timer_title">Έφτασα σπίτι</string>
     <string name="notification_triggers_title">Ενεργοποιητές ασφαλείας ενεργοί</string>

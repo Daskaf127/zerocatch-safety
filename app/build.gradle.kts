@@ -1,8 +1,38 @@
+import java.io.File
+import java.io.FileInputStream
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
 }
+
+val keystoreProperties = Properties()
+val keystorePropertiesFile = rootProject.file("keystore.properties")
+if (keystorePropertiesFile.exists()) {
+    FileInputStream(keystorePropertiesFile).use { keystoreProperties.load(it) }
+}
+
+fun signingValue(propertyKey: String, envKey: String): String? {
+    val fromFile = keystoreProperties.getProperty(propertyKey)?.trim().orEmpty()
+    if (fromFile.isNotEmpty()) return fromFile
+    val fromEnv = System.getenv(envKey)?.trim().orEmpty()
+    return fromEnv.ifEmpty { null }
+}
+
+val releaseStoreFilePath = signingValue("storeFile", "SAFEREACH_KEYSTORE_FILE")
+val releaseStorePassword = signingValue("storePassword", "SAFEREACH_KEYSTORE_PASSWORD")
+val releaseKeyAlias = signingValue("keyAlias", "SAFEREACH_KEY_ALIAS")
+val releaseKeyPassword = signingValue("keyPassword", "SAFEREACH_KEY_PASSWORD")
+val releaseStoreFile = releaseStoreFilePath?.let { path ->
+    val candidate = File(path)
+    if (candidate.isAbsolute) candidate else rootProject.file(path)
+}
+val hasReleaseSigning = releaseStoreFile?.isFile == true &&
+    !releaseStorePassword.isNullOrBlank() &&
+    !releaseKeyAlias.isNullOrBlank() &&
+    !releaseKeyPassword.isNullOrBlank()
 
 android {
     namespace = "eu.zerocatch.safety"
@@ -27,12 +57,28 @@ android {
         )
     }
 
+    signingConfigs {
+        if (hasReleaseSigning) {
+            create("release") {
+                storeFile = releaseStoreFile
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // Sideloadable test build: R8 + resource shrinking, signed with the debug key.
+            // Minified Play / sideload build. Uses the upload keystore when present;
+            // otherwise stays debug-signed so local and CI builds keep working.
             isMinifyEnabled = true
             isShrinkResources = true
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = if (hasReleaseSigning) {
+                signingConfigs.getByName("release")
+            } else {
+                signingConfigs.getByName("debug")
+            }
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",

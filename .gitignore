@@ -16,4 +16,5 @@
 *.keystore
 *.jks
 keystore.properties
+/keystore.properties
 .kotlin/
