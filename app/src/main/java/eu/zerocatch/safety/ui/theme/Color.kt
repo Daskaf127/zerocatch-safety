@@ -1,0 +1,37 @@
+package eu.zerocatch.safety.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val SosRed = Color(0xFFD32F2F)
+val SosRedDark = Color(0xFFB71C1C)
+val HomeBlue = Color(0xFF1565C0)
+val CallAmber = Color(0xFF8A5A00)
+val CallAmberOn = Color(0xFFFFFFFF)
+val FakeViolet = Color(0xFF7B1FA2)
+val SirenTeal = Color(0xFF00897B)
+val ReadyGreen = Color(0xFF2E7D32)
+val IceSlate = Color(0xFF37474F)
+
+val LightBackground = Color(0xFFF7F4EF)
+val LightSurface = Color(0xFFFFFFFF)
+val LightOn = Color(0xFF121212)
+val LightOnMuted = Color(0xFF2C2C2C)
+val LightOutline = Color(0xFF5C564E)
+val LightPrimaryContainer = Color(0xFFFFDAD6)
+val LightOnPrimaryContainer = Color(0xFF410002)
+val LightSecondaryContainer = Color(0xFFD6E4FF)
+val LightOnSecondaryContainer = Color(0xFF001B3D)
+val LightSurfaceVariant = Color(0xFFE8E2D8)
+val LightOnSurfaceVariant = Color(0xFF2C2C2C)
+
+val DarkBackground = Color(0xFF0E1116)
+val DarkSurface = Color(0xFF1A1F29)
+val DarkOn = Color(0xFFF7F4EF)
+val DarkOnMuted = Color(0xFFE6E1D8)
+val DarkOutline = Color(0xFFC9C2B6)
+val DarkPrimaryContainer = Color(0xFF8C1D18)
+val DarkOnPrimaryContainer = Color(0xFFFFDAD6)
+val DarkSecondaryContainer = Color(0xFF0D3A6E)
+val DarkOnSecondaryContainer = Color(0xFFD6E4FF)
+val DarkSurfaceVariant = Color(0xFF2A3140)
+val DarkOnSurfaceVariant = Color(0xFFE6E1D8)
