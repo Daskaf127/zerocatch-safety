@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ZeroCatchSafety"
+rootProject.name = "SafeReach"
 include(":app")

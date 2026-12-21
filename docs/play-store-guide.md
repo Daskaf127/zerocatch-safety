@@ -1,11 +1,13 @@
-# ZeroCatch Safety — Play Store release guide
+# SafeReach — Play Store release guide
 
 Studio: **ZeroCatch**  
-Working title: **ZeroCatch Safety**  
+App name: **SafeReach** (SafeReach by ZeroCatch)  
 Package: `eu.zerocatch.safety`  
-Display name: change `app_name` in `app/src/main/res/values/strings.xml` (and translations) before upload if the public name changes.
+Display name: `SafeReach` in `app/src/main/res/values/strings.xml` (`app_name`) and every translation.
 
 This app is a native Android project. Do not publish it as a web app.
+
+The complete copy-paste kit for Google Play Console is in `docs/play-store-release-kit.md`. This page is the shorter engineering overview.
 
 ## 1. Create a signing keystore
 
@@ -13,21 +15,21 @@ Keep the keystore and passwords offline. Do not commit them.
 
 ```bash
 keytool -genkeypair -v \
-  -keystore zerocatch-safety-upload.jks \
-  -alias zerocatch \
+  -keystore safereach-upload.jks \
+  -alias safereach \
   -keyalg RSA -keysize 4096 -validity 10000
 ```
 
-Create `keystore.properties` locally (already gitignored):
+Create `keystore.properties` in the repository root (already gitignored):
 
 ```
-storeFile=zerocatch-safety-upload.jks
+storeFile=safereach-upload.jks
 storePassword=...
-keyAlias=zerocatch
+keyAlias=safereach
 keyPassword=...
 ```
 
-Wire a `signingConfigs.release` block in `app/build.gradle.kts` before the first Play upload. Until then, debug builds are enough for device testing.
+You can also supply `SAFEREACH_KEYSTORE_FILE`, `SAFEREACH_KEYSTORE_PASSWORD`, `SAFEREACH_KEY_ALIAS`, and `SAFEREACH_KEY_PASSWORD`. If neither the file nor the environment variables are present, release builds stay debug-signed so local and CI builds keep working.
 
 ## 2. Build the Android App Bundle
 
@@ -45,6 +47,14 @@ Debug APK for sideload testing:
 
 Path: `app/build/outputs/apk/debug/app-debug.apk`
 
+Compact minified sideload APK:
+
+```bash
+./gradlew assembleRelease
+```
+
+Path: `app/build/outputs/apk/release/app-release.apk`
+
 ## 3. Play Console Data safety answers
 
 Answer from the actual product, not from a generic template:
@@ -59,6 +69,8 @@ Answer from the actual product, not from a generic template:
 - **Ads / analytics / crash SDKs:** none.
 
 If you later enable the tip jar, Play Billing talks to Google Play. Still declare that safety data is not collected by ZeroCatch.
+
+Exact Console clicks are listed in `docs/play-store-release-kit.md`.
 
 ## 4. SEND_SMS declaration (Physical safety)
 
@@ -75,11 +87,15 @@ Also declare foreground services for location (SOS), special use (timer / option
 
 `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` is used so SOS and the check-in timer can keep running. Explain that in the permission declaration.
 
+Location is used only for the same user-initiated or user-configured safety actions. Ready-to-paste justifications are in the release kit.
+
 ## 5. Store listing notes
 
 - Category: tools or health-adjacent personal safety, depending on Console options.
+- Store title: `SafeReach: Offline SOS Safety` (English) / `SafeReach: SOS Ασφάλεια` (Greek).
 - Short description: offline SOS, local contacts, 112 shortcut, no ads.
-- Privacy policy URL: host `docs/privacy-policy.html` on GitHub Pages or any static host with no trackers.
+- Privacy policy URL: [https://zerocatch.github.io/zerocatch-safety/privacy-policy.html](https://zerocatch.github.io/zerocatch-safety/privacy-policy.html)
+- Source: [https://github.com/ZeroCatch/zerocatch-safety](https://github.com/ZeroCatch/zerocatch-safety)
 - Content rating: complete the questionnaire honestly. The app is a safety helper, not a medical device, and does not replace 112.
 - Target audience: adults / general audience, not designed for children.
 
@@ -108,10 +124,12 @@ buildConfigField("boolean", "ENABLE_TIP_JAR", "false")
 
 Leave it `false` for maximum privacy and the simplest non-trader declaration. Safety features never depend on this flag.
 
+Developer name in Play Console: **ZeroCatch**.
+
 ## 8. Pre-upload checklist
 
-- [ ] applicationId is final
-- [ ] `app_name` is final in every `strings.xml`
+- [ ] applicationId is `eu.zerocatch.safety`
+- [ ] `app_name` is `SafeReach` in every `strings.xml`
 - [ ] privacy policy URL is live and matches the in-app Transparency screen
 - [ ] Data safety form matches this guide
 - [ ] SMS declaration submitted
